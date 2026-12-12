@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 52" fill="none" color="#287fe2">
+  <title>WangWei-CM</title>
+  <path d="M44 26H282m296 0h238" opacity=".45" stroke="currentColor"/>
+  <g fill="currentColor">
+    <path d="M43 23h6v6h-6zm768 0h6v6h-6z"/>
+    <circle cx="281" cy="26" r="2.6"/><circle cx="579" cy="26" r="2.6"/>
+    <text x="461" y="33" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="bold" letter-spacing="3">WangWei-CM</text>
+  </g>
+  <g stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M320 28h8l4-16 9 7q5-2 10 0l9-7 4 16h8m-43 4q17 14 34 0"/>
+    <path d="M339 26v2m14-2v2"/>
+  </g>
+</svg>
