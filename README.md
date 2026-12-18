@@ -1,5 +1,13 @@
 <p align="center">
   <picture>
+    <source media="(min-width: 1280px) and (prefers-color-scheme: dark)" width="846" height="563" srcset="./assets/dark.svg?v=3">
+    <source media="(min-width: 1280px)" width="846" height="564" srcset="./assets/light.svg?v=3">
+    <source media="(min-width: 1160px) and (prefers-color-scheme: dark)" width="780" height="520" srcset="./assets/dark.svg?v=3">
+    <source media="(min-width: 1160px)" width="780" height="520" srcset="./assets/light.svg?v=3">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" width="660" height="440" srcset="./assets/dark.svg?v=3">
+    <source media="(min-width: 1024px)" width="660" height="440" srcset="./assets/light.svg?v=3">
+    <source media="(max-width: 460px) and (prefers-color-scheme: dark)" width="330" height="220" srcset="./assets/dark.svg?v=3">
+    <source media="(max-width: 460px)" width="330" height="220" srcset="./assets/light.svg?v=3">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg?v=3">
     <img src="./assets/light.svg?v=3" alt="蓝发猫耳角色" width="100%">
   </picture>
