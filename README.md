@@ -1,18 +1,8 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light.svg">
-    <img src="./assets/light.svg" alt="蓝发猫耳角色，耳朵轻动，刘海、发梢和尾巴随风摆动" width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <img src="./assets/signature.svg" alt="WangWei-CM" width="100%">
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/kswordark-dark.svg">
-    <img src="./assets/kswordark.svg" alt="KswordARK" width="100%">
-  </picture>
+  <a href="https://raw.githubusercontent.com/WangWei-CM/WangWei-CM/main/assets/kswordark.svg?v=2#play" title="点击重播 KswordARK 动画">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg?v=2">
+      <img src="./assets/light.svg?v=2" alt="蓝发猫耳角色、WangWei-CM 签名和 KswordARK 标志依次出现" width="100%">
+    </picture>
+  </a>
 </p>
