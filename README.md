@@ -9,3 +9,10 @@
 <p align="center">
   <img src="./assets/signature.svg" alt="WangWei-CM" width="100%">
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/kswordark-dark.svg">
+    <img src="./assets/kswordark.svg" alt="KswordARK" width="100%">
+  </picture>
+</p>
